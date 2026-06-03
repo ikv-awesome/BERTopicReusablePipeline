@@ -134,6 +134,18 @@ All sample sizes and training sizes are capped automatically with `min(DESIRED_S
 **For non-English corpora:**  
 The vectoriser in notebook 3 already includes Dutch, Spanish, French, and German stopwords alongside English. Add additional languages by extending the `languages` list in `fit_bertopic`.
 
+## Citation
+
+If you use this code in your research, please cite:
+
+```bibtex
+@article{
+  title={What’s on Their For You Page? A Large-Scale Computational Approach to Analyzing Adolescents’ TikTok Archives Through Hashtag Topic Modeling},
+  author={Dr. Amber van der Wal, Inga Vondenhof, Konrad Mikalauskas, Dr. Rebecca Godard, Kfir Zoini, Dr. Felicia Loecherbach, Dr. Ine Beyens},
+  journal={Computational Communication Research},
+  year={2026}
+}
+
 ---
 
 ## AI disclosure
